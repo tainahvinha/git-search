@@ -1,59 +1,58 @@
 # GitSearch
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
+Esse projeto foi gerado usando [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5, com o intuito de pesquisar usuários no GitHub e obter informações básicas do usuários e de seus repositórios.
 
-## Development server
+A aplicação permite:
+- Pesquisar usuários do GitHub
+- Visualizar informações do perfil
+- Listar os repositórios do usuário
+- Filtrar repositórios por nome
+- Ordenar repositórios por nome ou quantidade de estrelas
+- Visualizar detalhes de um repositório
+- Paginar a lista de repositórios
+- Exibir mensagens de erro utilizando SweetAlert2
 
-To start a local development server, run:
+## Instalação
+
+Para rodar localmente, clone o repositório e entre na pasta do projeto:
+
+```bash
+cd git-search
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+## Executando a aplicação
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abra o browser e navegue para `http://localhost:4200/`.
 
-## Code scaffolding
+## Testes unitários
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Para executar testes com o [Vitest](https://vitest.dev/) test runner, use o comando:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Teste E2E
 
-For end-to-end (e2e) testing, run:
+Para end-to-end (e2e), rode:
+```bash
+npx cypress open
+```
+Ou executar diretamente pelo terminal:
 
 ```bash
-ng e2e
+npx cypress run
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.

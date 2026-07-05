@@ -1,0 +1,48 @@
+<div class="container mt-5">
+    <div class="d-flex justify-content-end mb-4">          
+            <button class="btn btn-dark" (click)="goBack()">
+                Voltar
+            </button>
+        </div>
+
+    @if (repo) {
+    <div class="card p-4">       
+        <div class="row mt-2">        
+            <div class="col-md-6">
+                <h2>{{ repo.name }}</h2>               
+            </div>   
+            <div class="col-md-6 text-end">
+                <a [href]="repo.html_url" target="_blank" class="btn btn-dark">
+                    Acessar no GitHub
+                </a>
+            </div>
+
+
+            <p class="text-muted">
+                {{ repo.description || 'Sem descrição disponível.' }}
+            </p>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <strong>Estrelas</strong>
+                <p>{{ repo.stargazers_count }}</p>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Forks</strong>
+                <p>{{ repo.forks_count }}</p>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Issues abertas</strong>
+                <p>{{ repo.open_issues_count }}</p>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Linguagem</strong>
+                <p>{{ repo.language || 'Não informada' }}</p>
+            </div>
+        </div>
+    </div>
+    }
+</div>
