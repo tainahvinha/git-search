@@ -32,6 +32,12 @@ npm install
 ng serve
 ```
 
+Caso o Angular CLI não esteja instalado globalmente, utilize:
+
+```bash
+npx ng serve
+```
+
 Abra o browser e navegue para `http://localhost:4200/`.
 
 ## Testes unitários
